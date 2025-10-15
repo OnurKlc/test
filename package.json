@@ -1,0 +1,20 @@
+{
+  "name": "tb-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter '@tb/ui' build && pnpm --filter './apps/*' --parallel dev",
+    "dev:extranet": "pnpm --filter extranet dev",
+    "dev:unique": "pnpm --filter unique dev",
+    "build": "pnpm --filter @tb/ui build && pnpm --filter './apps/*' build",
+    "build:ui": "pnpm --filter @tb/ui build",
+    "lint": "pnpm --filter './apps/*' lint",
+    "storybook": "pnpm --filter @tb/ui storybook",
+    "build-storybook": "pnpm --filter @tb/ui build-storybook"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
